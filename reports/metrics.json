@@ -1,0 +1,32 @@
+{
+  "cv_roc_auc": {
+    "logistic_regression": 0.8462,
+    "random_forest": 0.8448,
+    "gradient_boosting": 0.8472
+  },
+  "best_model": "gradient_boosting",
+  "test": {
+    "roc_auc": 0.8448,
+    "pr_auc": 0.6572,
+    "brier": 0.1355,
+    "churn_rate": 0.2654
+  },
+  "strategies": {
+    "Contact nobody": {
+      "contacted": 0,
+      "profit": 0.0
+    },
+    "Contact everyone": {
+      "contacted": 1409,
+      "profit": -1868.45
+    },
+    "Probability >= 0.5": {
+      "contacted": 283,
+      "profit": 22590.97
+    },
+    "Value-aware (expected gain > 0)": {
+      "contacted": 514,
+      "profit": 28998.87
+    }
+  }
+}
